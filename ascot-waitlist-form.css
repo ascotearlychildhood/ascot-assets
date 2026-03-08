@@ -1,0 +1,253 @@
+/* Ascot Early Childhood - MyWaitlist Form Custom CSS */
+
+/* Import brand font */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&display=swap');
+
+/* Base form styling */
+body,
+.form-container,
+.enquiry-form {
+  font-family: 'Calibri Light', Calibri, Arial, sans-serif !important;
+  background-color: #f9f9f7 !important;
+  color: #3d3d3d !important;
+}
+
+/* Form wrapper */
+form,
+.form-group,
+.enquiry-form {
+  max-width: 560px !important;
+  margin: 0 auto !important;
+  padding: 40px 50px !important;
+  background-color: #ffffff !important;
+  border-radius: 4px !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04) !important;
+}
+
+/* Headings */
+h1, h2, h3, h4,
+.form-title,
+.form-header {
+  font-family: 'Cormorant Garamond', Georgia, serif !important;
+  font-weight: 400 !important;
+  color: #2c4a3e !important;
+  letter-spacing: -0.5px !important;
+}
+
+h1, .form-title {
+  font-size: 32px !important;
+  margin-bottom: 20px !important;
+}
+
+/* Labels */
+label,
+.control-label,
+.form-label {
+  font-family: 'Calibri Light', Calibri, Arial, sans-serif !important;
+  font-size: 14px !important;
+  font-weight: 600 !important;
+  color: #7d8c6e !important;
+  letter-spacing: 0.3px !important;
+  margin-bottom: 6px !important;
+}
+
+/* Input fields */
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+input[type="number"],
+input[type="password"],
+select,
+textarea,
+.form-control {
+  font-family: 'Calibri Light', Calibri, Arial, sans-serif !important;
+  font-size: 15px !important;
+  color: #3d3d3d !important;
+  background-color: #ffffff !important;
+  border: 1px solid #e8e8e4 !important;
+  border-radius: 4px !important;
+  padding: 14px 16px !important;
+  width: 100% !important;
+  box-sizing: border-box !important;
+  transition: border-color 0.2s ease !important;
+  -webkit-appearance: none !important;
+  -moz-appearance: none !important;
+  appearance: none !important;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="tel"]:focus,
+input[type="date"]:focus,
+input[type="number"]:focus,
+input[type="password"]:focus,
+select:focus,
+textarea:focus,
+.form-control:focus {
+  outline: none !important;
+  border-color: #7d8c6e !important;
+  box-shadow: 0 0 0 2px rgba(125, 140, 110, 0.15) !important;
+}
+
+/* Placeholder text */
+input::placeholder,
+textarea::placeholder,
+select option:first-child {
+  color: #b0b0a8 !important;
+  font-style: normal !important;
+}
+
+/* Textarea */
+textarea,
+textarea.form-control {
+  min-height: 100px !important;
+  resize: vertical !important;
+  line-height: 1.8 !important;
+}
+
+/* Select dropdowns */
+select,
+select.form-control {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%237d8c6e' d='M6 8L1 3h10z'/%3E%3C/svg%3E") !important;
+  background-repeat: no-repeat !important;
+  background-position: right 16px center !important;
+  padding-right: 40px !important;
+}
+
+/* Day selector buttons (Mon, Tue, Wed, Thu, Fri) */
+.day-selector button,
+.day-selector label,
+.day-selector input[type="checkbox"] + label,
+.btn-group .btn,
+.btn-group-toggle .btn {
+  font-family: 'Calibri Light', Calibri, Arial, sans-serif !important;
+  font-size: 14px !important;
+  color: #3d3d3d !important;
+  background-color: #ffffff !important;
+  border: 1px solid #e8e8e4 !important;
+  border-radius: 4px !important;
+  padding: 10px 18px !important;
+  margin-right: 8px !important;
+  margin-bottom: 8px !important;
+  cursor: pointer !important;
+  transition: all 0.2s ease !important;
+}
+
+.day-selector button:hover,
+.day-selector label:hover,
+.btn-group .btn:hover,
+.btn-group-toggle .btn:hover {
+  border-color: #7d8c6e !important;
+  color: #2c4a3e !important;
+}
+
+.day-selector button.active,
+.day-selector button.selected,
+.day-selector input[type="checkbox"]:checked + label,
+.btn-group .btn.active,
+.btn-group-toggle .btn.active {
+  background-color: #7d8c6e !important;
+  border-color: #7d8c6e !important;
+  color: #ffffff !important;
+}
+
+/* Submit button */
+input[type="submit"],
+button[type="submit"],
+.btn-primary,
+.btn-submit,
+.submit-btn {
+  font-family: 'Calibri Light', Calibri, Arial, sans-serif !important;
+  font-size: 15px !important;
+  font-weight: 400 !important;
+  color: #ffffff !important;
+  background-color: #7d8c6e !important;
+  border: none !important;
+  border-radius: 4px !important;
+  padding: 16px 40px !important;
+  letter-spacing: 0.3px !important;
+  cursor: pointer !important;
+  transition: background-color 0.2s ease !important;
+  display: inline-block !important;
+  text-align: center !important;
+  text-decoration: none !important;
+}
+
+input[type="submit"]:hover,
+button[type="submit"]:hover,
+.btn-primary:hover,
+.btn-submit:hover,
+.submit-btn:hover {
+  background-color: #6b7a5e !important;
+}
+
+/* Links */
+a {
+  color: #7d8c6e !important;
+  text-decoration: none !important;
+}
+
+a:hover {
+  color: #2c4a3e !important;
+  text-decoration: underline !important;
+}
+
+/* Form group spacing */
+.form-group,
+.field-group,
+.form-row {
+  margin-bottom: 20px !important;
+}
+
+/* Dividers / horizontal rules */
+hr {
+  border: none !important;
+  border-top: 1px solid #e8e8e4 !important;
+  margin: 30px 0 !important;
+}
+
+/* Error messages */
+.error,
+.field-validation-error,
+.has-error .help-block,
+.text-danger,
+.validation-summary-errors {
+  color: #c45a5a !important;
+  font-size: 13px !important;
+  font-family: 'Calibri Light', Calibri, Arial, sans-serif !important;
+  margin-top: 4px !important;
+}
+
+.has-error input,
+.has-error select,
+.has-error textarea,
+input.input-validation-error,
+select.input-validation-error {
+  border-color: #c45a5a !important;
+}
+
+/* Required field indicator */
+.required,
+.field-required {
+  color: #7d8c6e !important;
+}
+
+/* Checkbox and radio styling */
+input[type="checkbox"],
+input[type="radio"] {
+  accent-color: #7d8c6e !important;
+}
+
+/* reCAPTCHA spacing */
+.g-recaptcha,
+.recaptcha-container {
+  margin-top: 24px !important;
+  margin-bottom: 24px !important;
+}
+
+/* Remove default browser styling */
+* {
+  -webkit-font-smoothing: antialiased !important;
+  -moz-osx-font-smoothing: grayscale !important;
+}
