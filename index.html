@@ -1,524 +1,1244 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="en-AU">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Ascot Early Childhood — a small, slow early learning home</title>
-<meta name="description" content="A small, nature-led early learning home in Ascot, Brisbane. Unhurried mornings, muddy hands, and children known by name.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..500;1,9..144,300..500&family=Inter:wght@300;400;500&family=Caveat:wght@500&display=swap" rel="stylesheet">
-<style>
-  :root{
-    --bone:#F5F1EA;
-    --paper:#FBF8F2;
-    --sage:#7D8C6E;
-    --forest:#2C4A3E;
-    --clay:#C9A68A;
-    --ink:#2B2824;
-    --mute:#6E6A60;
-    --rule:rgba(43,40,36,.12);
-  }
-  *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth}
-  body{
-    background:var(--bone);
-    color:var(--ink);
-    font-family:'Inter',system-ui,sans-serif;
-    font-weight:300;
-    font-size:16px;
-    line-height:1.6;
-    -webkit-font-smoothing:antialiased;
-    overflow-x:hidden;
-    position:relative;
-  }
-  /* subtle paper grain over everything */
-  body::before{
-    content:"";
-    position:fixed;inset:0;
-    pointer-events:none;z-index:200;
-    background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/><feColorMatrix values='0 0 0 0 0.17 0 0 0 0 0.16 0 0 0 0 0.14 0 0 0 0.5 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
-    opacity:.05;mix-blend-mode:multiply;
-  }
-  a{color:inherit;text-decoration:none}
-  ::selection{background:var(--sage);color:var(--bone)}
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ascot Early Childhood | Boutique Childcare in Ascot, Brisbane</title>
+  <meta name="description" content="Ascot Early Childhood is a boutique childcare centre in Ascot, Brisbane offering nurturing, nature-inspired early education for children aged 6 weeks to 5 years.">
+  <meta name="theme-color" content="#2c4a3e">
 
-  .serif{font-family:'Fraunces',Georgia,serif;font-weight:350;letter-spacing:-.01em}
-  .script{font-family:'Caveat',cursive}
-  .micro{
-    font-size:11px;letter-spacing:.22em;text-transform:uppercase;
-    font-weight:400;color:var(--mute);
-  }
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ascot Early Childhood | Boutique Childcare in Ascot, Brisbane">
+  <meta property="og:description" content="A nurturing, nature-inspired environment where every child is known, valued, and empowered to grow.">
+  <meta property="og:image" content="/og-image.jpg">
+  <meta property="og:url" content="https://ascotearlychildhood.com.au/">
+  <meta property="og:locale" content="en_AU">
+  <meta property="og:site_name" content="Ascot Early Childhood">
 
-  .wrap{max-width:1240px;margin:0 auto;padding:0 40px}
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Ascot Early Childhood | Boutique Childcare in Ascot, Brisbane">
+  <meta name="twitter:description" content="A nurturing, nature-inspired environment where every child is known, valued, and empowered to grow.">
+  <meta name="twitter:image" content="/og-image.jpg">
 
-  /* ====== NAV ====== */
-  header.nav{
-    position:sticky;top:0;z-index:50;
-    background:var(--bone);
-    border-bottom:1px solid var(--rule);
-  }
-  .nav-inner{
-    display:flex;align-items:center;justify-content:space-between;
-    padding:22px 40px;
-  }
-  .mark{
-    font-family:'Fraunces',serif;
-    font-variation-settings:"opsz" 144,"wght" 380;
-    font-size:20px;letter-spacing:-.01em;color:var(--ink);
-  }
-  .mark em{font-style:italic;color:var(--sage);font-weight:350}
-  .nav-right{display:flex;gap:28px;align-items:baseline}
-  .nav-right .micro:hover{color:var(--ink)}
-  .nav-cta{
-    font-family:'Inter',sans-serif;font-size:13px;font-weight:400;
-    color:var(--ink);
-    border-bottom:1px solid var(--ink);padding-bottom:2px;
-  }
-  .nav-cta:hover{color:var(--sage);border-color:var(--sage)}
+  <!-- Canonical & Favicons -->
+  <link rel="canonical" href="https://ascotearlychildhood.com.au/">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 
-  /* ====== HERO ====== */
-  .hero{padding:80px 40px 90px;position:relative}
-  .hero-grid{
-    max-width:1240px;margin:0 auto;
-    display:grid;grid-template-columns:1.25fr 1fr;
-    gap:60px;align-items:end;
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ChildCare",
+    "name": "Ascot Early Childhood",
+    "description": "Boutique childcare centre in Ascot, Brisbane offering nurturing, nature-inspired early education.",
+    "url": "https://ascotearlychildhood.com.au",
+    "telephone": "+61-7-XXXX-XXXX",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "[Street Address]",
+      "addressLocality": "Ascot",
+      "addressRegion": "QLD",
+      "postalCode": "4007",
+      "addressCountry": "AU"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": -27.4305,
+      "longitude": 153.0605
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "07:00",
+        "closes": "18:00"
+      }
+    ],
+    "priceRange": "$$"
   }
-  .hero h1{
-    font-family:'Fraunces',serif;
-    font-variation-settings:"opsz" 144,"wght" 320;
-    font-size:clamp(44px,7.2vw,108px);
-    line-height:.98;letter-spacing:-.025em;
-    color:var(--forest);
-    max-width:16ch;
-  }
-  .hero h1 em{font-style:italic;color:var(--sage);font-weight:300}
-  .hero-meta{
-    display:grid;grid-template-columns:1fr 1fr;gap:28px;
-    padding-top:24px;border-top:1px solid var(--rule);
-    margin-top:40px;
-  }
-  .hero-meta p{font-size:14px;color:var(--mute);line-height:1.65;max-width:28ch}
-  .hero-meta .col-label{display:block;margin-bottom:8px}
+  </script>
 
-  .plate{
-    position:relative;
-    aspect-ratio:3/4;
-    background:
-      radial-gradient(120% 80% at 50% 100%, #A8BA9B 0%, #7D8C6E 55%, #5E6B53 100%);
-    border-top-left-radius:50% 30%;
-    border-top-right-radius:50% 30%;
-    overflow:hidden;
-    box-shadow:inset 0 -1px 0 rgba(0,0,0,.08);
-  }
-  .plate::after{
-    content:"";position:absolute;inset:0;
-    background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 500'><g fill='none' stroke='%23F5F1EA' stroke-opacity='.22' stroke-width='1.2' stroke-linecap='round'><path d='M40 420 C 80 380, 120 360, 180 370'/><path d='M200 440 C 240 400, 300 390, 360 410'/><path d='M90 400 q 10 -18 22 -22 q 4 14 -2 26'/><path d='M260 420 q 8 -20 20 -22 q 6 14 -2 28'/></g></svg>") center/cover;
-  }
-  .plate-badge{
-    position:absolute;left:24px;top:24px;
-    width:92px;height:92px;border-radius:50%;
-    border:1px solid rgba(245,241,234,.5);
-    display:flex;align-items:center;justify-content:center;
-    font-family:'Fraunces',serif;font-style:italic;
-    font-variation-settings:"opsz" 144,"wght" 300;
-    font-size:13px;color:var(--bone);
-    letter-spacing:.02em;text-align:center;line-height:1.3;
-  }
-  .plate-cap{
-    position:absolute;right:-8px;bottom:28px;
-    writing-mode:vertical-rl;transform:rotate(180deg);
-    font-family:'Caveat',cursive;color:var(--bone);
-    font-size:18px;opacity:.85;letter-spacing:.02em;
-  }
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Outfit:wght@300;400;500;600&display=swap');
 
-  /* ====== MARQUEE ====== */
-  .marquee{
-    border-block:1px solid var(--rule);
-    overflow:hidden;padding:22px 0;background:var(--paper);
-  }
-  .marquee-track{
-    display:flex;gap:48px;white-space:nowrap;
-    animation:scroll 42s linear infinite;
-    will-change:transform;
-  }
-  .marquee span{
-    font-family:'Fraunces',serif;font-style:italic;
-    font-variation-settings:"opsz" 144,"wght" 300;
-    font-size:30px;color:var(--sage);
-  }
-  .marquee .dot{
-    color:var(--clay);font-style:normal;
-    font-family:'Inter',sans-serif;font-size:22px;align-self:center;
-  }
-  @keyframes scroll{
-    from{transform:translateX(0)}
-    to{transform:translateX(-50%)}
-  }
-  @media (prefers-reduced-motion:reduce){
-    .marquee-track{animation:none}
-  }
+    :root {
+      --color-primary: #7d8c6e;
+      --color-dark: #2c4a3e;
+      --color-primary-hover: #6b7a5e;
+      --color-bg: #f9f9f7;
+      --color-white: #ffffff;
+      --color-text: #3d3d3d;
+      --color-placeholder: #b0b0a8;
+      --color-border: #e8e8e4;
+      --color-error: #c45a5a;
 
-  /* ====== ETHOS ====== */
-  .ethos{padding:120px 40px}
-  .ethos-inner{
-    max-width:1100px;margin:0 auto;
-    display:grid;grid-template-columns:220px 1fr;gap:80px;
-  }
-  .ethos-lead{position:sticky;top:120px;align-self:start}
-  .ethos-lead h2{
-    font-family:'Fraunces',serif;
-    font-variation-settings:"opsz" 144,"wght" 340;
-    font-size:36px;line-height:1.05;letter-spacing:-.02em;
-    color:var(--forest);margin-top:16px;
-  }
-  .ethos-list{display:flex;flex-direction:column}
-  .ethos-item{
-    display:grid;grid-template-columns:80px 1fr;gap:36px;
-    padding:32px 0;border-top:1px solid var(--rule);
-    align-items:baseline;
-  }
-  .ethos-item:last-child{border-bottom:1px solid var(--rule)}
-  .ethos-num{
-    font-family:'Fraunces',serif;font-style:italic;
-    font-variation-settings:"opsz" 144,"wght" 300;
-    font-size:24px;color:var(--clay);
-  }
-  .ethos-body h3{
-    font-family:'Fraunces',serif;
-    font-variation-settings:"opsz" 72,"wght" 400;
-    font-size:24px;line-height:1.2;letter-spacing:-.01em;
-    color:var(--ink);margin-bottom:8px;
-  }
-  .ethos-body p{color:var(--mute);font-size:15px;line-height:1.7;max-width:52ch}
+      --color-primary-10: rgba(125, 140, 110, 0.10);
+      --color-primary-15: rgba(125, 140, 110, 0.15);
+      --color-primary-30: rgba(125, 140, 110, 0.30);
+      --color-dark-overlay: rgba(44, 74, 62, 0.55);
 
-  /* ====== PROGRAMMES ====== */
-  .programmes{
-    padding:120px 40px;background:var(--paper);
-    border-block:1px solid var(--rule);
-  }
-  .programmes-head{
-    max-width:1100px;margin:0 auto 56px;
-    display:flex;justify-content:space-between;align-items:baseline;gap:40px;
-  }
-  .programmes-head h2{
-    font-family:'Fraunces',serif;
-    font-variation-settings:"opsz" 144,"wght" 320;
-    font-size:clamp(40px,5.5vw,72px);line-height:1;letter-spacing:-.025em;
-    color:var(--forest);max-width:12ch;
-  }
-  .programmes-head h2 em{font-style:italic;color:var(--sage);font-weight:300}
-  .programmes-head aside{max-width:32ch;color:var(--mute);font-size:14px;line-height:1.7}
+      --font-heading: 'Cormorant Garamond', Georgia, serif;
+      --font-body: 'Outfit', 'Calibri Light', Calibri, Arial, sans-serif;
 
-  .prog-list{max-width:1100px;margin:0 auto}
-  .prog-row{
-    display:grid;grid-template-columns:minmax(180px,1fr) 1.3fr 1.6fr 80px;
-    gap:40px;align-items:center;
-    padding:34px 0;border-top:1px solid var(--rule);
-    transition:background .25s;
-  }
-  .prog-row:last-child{border-bottom:1px solid var(--rule)}
-  .prog-row:hover{background:rgba(125,140,110,.05)}
-  .prog-age{
-    font-family:'Fraunces',serif;
-    font-variation-settings:"opsz" 144,"wght" 300;
-    font-size:32px;line-height:1;color:var(--sage);letter-spacing:-.01em;
-  }
-  .prog-name{
-    font-family:'Fraunces',serif;font-style:italic;
-    font-variation-settings:"opsz" 72,"wght" 420;
-    font-size:22px;color:var(--ink);
-  }
-  .prog-line{color:var(--mute);font-size:14px;line-height:1.65}
-  .prog-arrow{
-    justify-self:end;color:var(--mute);font-size:22px;
-    font-family:'Fraunces',serif;font-weight:300;
-  }
-  .prog-row:hover .prog-arrow{color:var(--sage);transform:translateX(4px)}
-  .prog-arrow{transition:transform .25s,color .25s}
+      --space-xs: 8px;
+      --space-sm: 16px;
+      --space-md: 24px;
+      --space-lg: 40px;
+      --space-xl: 64px;
+      --space-2xl: 96px;
 
-  /* ====== A DAY HERE ====== */
-  .day{padding:140px 40px}
-  .day-inner{
-    max-width:1100px;margin:0 auto;
-    display:grid;grid-template-columns:.9fr 1.1fr;gap:80px;align-items:start;
-  }
-  .day-plate{
-    aspect-ratio:4/5;
-    background:
-      radial-gradient(120% 80% at 50% 0%, #E0C7AE 0%, #C9A68A 60%, #A68663 100%);
-    border-top-left-radius:50% 30%;
-    border-top-right-radius:50% 30%;
-    position:relative;overflow:hidden;
-  }
-  .day-plate::after{
-    content:"";position:absolute;inset:0;
-    background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 500'><g fill='none' stroke='%23F5F1EA' stroke-opacity='.25' stroke-width='1.2' stroke-linecap='round'><circle cx='200' cy='160' r='54'/><path d='M70 440 q 70 -30 130 -30 q 60 0 130 30'/><path d='M120 380 q 8 -14 22 -14 q 8 14 0 24'/></g></svg>") center/cover;
-  }
-  .day-content h2{
-    font-family:'Fraunces',serif;
-    font-variation-settings:"opsz" 144,"wght" 320;
-    font-size:clamp(36px,4.5vw,56px);line-height:1.05;letter-spacing:-.02em;
-    color:var(--forest);margin-bottom:36px;max-width:14ch;
-  }
-  .day-content h2 em{font-style:italic;color:var(--sage);font-weight:300}
-  .day-list{list-style:none;counter-reset:d}
-  .day-list li{
-    display:grid;grid-template-columns:90px 1fr;gap:28px;
-    padding:18px 0;border-top:1px dashed var(--rule);align-items:baseline;
-  }
-  .day-list li:last-child{border-bottom:1px dashed var(--rule)}
-  .day-time{
-    font-family:'Fraunces',serif;font-style:italic;
-    font-variation-settings:"opsz" 72,"wght" 350;
-    font-size:16px;color:var(--clay);
-  }
-  .day-text{font-size:15px;color:var(--ink);line-height:1.55}
-  .day-text em{color:var(--mute);font-style:normal;font-size:13px;margin-left:6px}
-  .day-sig{
-    margin-top:36px;
-    font-family:'Caveat',cursive;font-size:26px;color:var(--sage);
-  }
+      --container-max: 1140px;
+      --container-padding: 24px;
+      --border-radius: 4px;
+      --border-radius-lg: 8px;
 
-  /* ====== VISIT ====== */
-  .visit{
-    background:var(--forest);color:var(--bone);
-    padding:140px 40px;position:relative;overflow:hidden;
-  }
-  .visit::before{
-    content:"";position:absolute;top:-140px;left:50%;transform:translateX(-50%);
-    width:min(900px,90vw);height:280px;
-    background:var(--bone);opacity:.04;
-    border-radius:50% 50% 0 0 / 100% 100% 0 0;
-  }
-  .visit-inner{max-width:1100px;margin:0 auto;position:relative}
-  .visit h2{
-    font-family:'Fraunces',serif;
-    font-variation-settings:"opsz" 144,"wght" 300;
-    font-size:clamp(44px,6vw,88px);line-height:1;letter-spacing:-.025em;
-    max-width:14ch;margin-bottom:56px;
-  }
-  .visit h2 em{font-style:italic;color:var(--clay);font-weight:300}
-  .visit-grid{
-    display:grid;grid-template-columns:repeat(3,1fr);gap:48px;
-    padding-top:32px;border-top:1px solid rgba(245,241,234,.18);
-  }
-  .visit-col .micro{color:rgba(245,241,234,.55);margin-bottom:12px}
-  .visit-col p{font-size:15px;line-height:1.7;color:rgba(245,241,234,.9);font-weight:300}
-  .visit-cta{
-    display:inline-block;margin-top:56px;
-    font-family:'Fraunces',serif;font-style:italic;
-    font-variation-settings:"opsz" 144,"wght" 320;
-    font-size:28px;color:var(--bone);
-    border-bottom:1px solid rgba(245,241,234,.5);padding-bottom:4px;
-  }
-  .visit-cta:hover{color:var(--clay);border-color:var(--clay)}
+      --transition-fast: 0.2s ease;
+      --transition-med: 0.4s ease;
+      --transition-slow: 0.7s ease;
 
-  /* ====== FOOTER ====== */
-  footer{
-    padding:28px 40px;background:var(--bone);
-    display:flex;justify-content:space-between;align-items:center;
-    font-size:12px;color:var(--mute);
-  }
-  footer .micro{font-size:11px}
+      --header-height: 72px;
+    }
 
-  /* ====== RESPONSIVE ====== */
-  @media (max-width:900px){
-    .wrap,.nav-inner{padding-left:24px;padding-right:24px}
-    .hero{padding:48px 24px 64px}
-    .hero-grid{grid-template-columns:1fr;gap:48px}
-    .plate{max-width:420px;margin:0 auto;width:100%}
-    .ethos{padding:80px 24px}
-    .ethos-inner{grid-template-columns:1fr;gap:40px}
-    .ethos-lead{position:static}
-    .programmes{padding:80px 24px}
-    .programmes-head{flex-direction:column;align-items:flex-start;gap:20px}
-    .prog-row{grid-template-columns:1fr;gap:8px;padding:24px 0}
-    .prog-arrow{display:none}
-    .day{padding:80px 24px}
-    .day-inner{grid-template-columns:1fr;gap:48px}
-    .visit{padding:96px 24px}
-    .visit-grid{grid-template-columns:1fr;gap:32px}
-    .visit h2{margin-bottom:40px}
-    footer{flex-direction:column;gap:8px;text-align:center}
-  }
-  @media (max-width:520px){
-    .nav-right .micro{display:none}
-    .hero-meta{grid-template-columns:1fr}
-    .day-list li{grid-template-columns:70px 1fr;gap:16px}
-  }
-</style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+      font-family: var(--font-body);
+      font-size: 16px;
+      line-height: 1.7;
+      color: var(--color-text);
+      background-color: var(--color-bg);
+      opacity: 0;
+      transition: opacity 0.6s ease;
+    }
+
+    body.loaded {
+      opacity: 1;
+    }
+
+    img, video {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      color: var(--color-primary);
+      text-decoration: none;
+      transition: color var(--transition-fast);
+    }
+
+    a:hover {
+      color: var(--color-dark);
+    }
+
+    ul {
+      list-style: none;
+    }
+
+    /* ACCESSIBILITY */
+    .skip-link {
+      position: absolute;
+      top: -100%;
+      left: 16px;
+      z-index: 10000;
+      padding: 12px 24px;
+      background: var(--color-dark);
+      color: var(--color-white);
+      border-radius: var(--border-radius);
+      font-size: 14px;
+      transition: top var(--transition-fast);
+    }
+
+    .skip-link:focus {
+      top: 16px;
+      color: var(--color-white);
+    }
+
+    *:focus-visible {
+      outline: 2px solid var(--color-primary);
+      outline-offset: 2px;
+    }
+
+    *:focus:not(:focus-visible) {
+      outline: none;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+      .hero-video {
+        display: none;
+      }
+      .reveal {
+        opacity: 1 !important;
+        transform: none !important;
+      }
+      body {
+        opacity: 1 !important;
+      }
+    }
+
+    /* LAYOUT */
+    .container {
+      max-width: var(--container-max);
+      margin: 0 auto;
+      padding: 0 var(--container-padding);
+    }
+
+    .section {
+      padding: var(--space-2xl) 0;
+    }
+
+    /* TYPOGRAPHY */
+    .eyebrow {
+      font-family: var(--font-body);
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--color-primary);
+      margin-bottom: var(--space-xs);
+    }
+
+    .section-heading {
+      font-family: var(--font-heading);
+      font-weight: 400;
+      font-size: clamp(2rem, 3vw, 2.75rem);
+      color: var(--color-dark);
+      letter-spacing: -0.5px;
+      margin-bottom: var(--space-lg);
+    }
+
+    /* BUTTONS */
+    .btn {
+      display: inline-block;
+      font-family: var(--font-body);
+      font-size: 15px;
+      font-weight: 500;
+      letter-spacing: 0.3px;
+      padding: 16px 40px;
+      border: none;
+      border-radius: var(--border-radius);
+      cursor: pointer;
+      text-decoration: none;
+      text-align: center;
+      transition: background-color var(--transition-fast), transform var(--transition-fast), box-shadow var(--transition-fast);
+    }
+
+    .btn-primary {
+      background-color: var(--color-primary);
+      color: var(--color-white);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--color-primary-hover);
+      color: var(--color-white);
+      transform: translateY(-2px);
+      box-shadow: 0 4px 15px var(--color-primary-30);
+    }
+
+    .btn-primary:active {
+      transform: translateY(0);
+      box-shadow: none;
+    }
+
+    /* HEADER / NAV */
+    .site-header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 1000;
+      padding: 16px 0;
+      transition: background-color var(--transition-fast), padding var(--transition-fast), box-shadow var(--transition-fast);
+    }
+
+    .site-header.header-scrolled {
+      background-color: var(--color-white);
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+      padding: 10px 0;
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      text-decoration: none;
+    }
+
+    .logo-text {
+      font-family: var(--font-heading);
+      font-size: 1.5rem;
+      font-weight: 500;
+      color: var(--color-white);
+      letter-spacing: -0.5px;
+      transition: color var(--transition-fast);
+    }
+
+    .site-header.header-scrolled .logo-text {
+      color: var(--color-dark);
+    }
+
+    #navLinks ul {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+    }
+
+    #navLinks a {
+      font-size: 15px;
+      font-weight: 400;
+      color: rgba(255, 255, 255, 0.9);
+      transition: color var(--transition-fast);
+    }
+
+    #navLinks a:hover {
+      color: var(--color-white);
+    }
+
+    .site-header.header-scrolled #navLinks a {
+      color: var(--color-text);
+    }
+
+    .site-header.header-scrolled #navLinks a:hover {
+      color: var(--color-dark);
+    }
+
+    .nav-cta {
+      background-color: var(--color-primary) !important;
+      color: var(--color-white) !important;
+      padding: 10px 24px;
+      border-radius: var(--border-radius);
+      transition: background-color var(--transition-fast), transform var(--transition-fast), box-shadow var(--transition-fast);
+    }
+
+    .nav-cta:hover {
+      background-color: var(--color-primary-hover) !important;
+      transform: translateY(-2px);
+      box-shadow: 0 4px 15px var(--color-primary-30);
+    }
+
+    .nav-cta:active {
+      transform: translateY(0);
+      box-shadow: none;
+    }
+
+    /* HAMBURGER */
+    .hamburger {
+      display: none;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 10px;
+      z-index: 1001;
+      width: 44px;
+      height: 44px;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .hamburger .bar {
+      display: block;
+      width: 24px;
+      height: 2px;
+      background-color: var(--color-white);
+      transition: all 0.3s ease;
+      transform-origin: center;
+    }
+
+    .site-header.header-scrolled .hamburger .bar {
+      background-color: var(--color-dark);
+    }
+
+    .hamburger.active .bar:nth-child(1) {
+      transform: translateY(8px) rotate(45deg);
+    }
+
+    .hamburger.active .bar:nth-child(2) {
+      opacity: 0;
+    }
+
+    .hamburger.active .bar:nth-child(3) {
+      transform: translateY(-8px) rotate(-45deg);
+    }
+
+    .hamburger.active .bar {
+      background-color: var(--color-dark);
+    }
+
+    .nav-overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.5);
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.35s ease;
+      z-index: 998;
+    }
+
+    .nav-overlay.active {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    /* HERO */
+    .hero {
+      position: relative;
+      height: 100vh;
+      min-height: 600px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .hero-video {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      min-width: 100%;
+      min-height: 100%;
+      transform: translate(-50%, -50%);
+      object-fit: cover;
+      z-index: 0;
+    }
+
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      background: var(--color-dark-overlay);
+      z-index: 1;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      text-align: center;
+      color: var(--color-white);
+      max-width: 720px;
+    }
+
+    .hero-content .eyebrow {
+      color: rgba(255, 255, 255, 0.85);
+      margin-bottom: var(--space-sm);
+    }
+
+    .hero-content h1 {
+      font-family: var(--font-heading);
+      font-weight: 400;
+      font-size: clamp(2.5rem, 5vw, 4rem);
+      letter-spacing: -0.5px;
+      color: var(--color-white);
+      margin-bottom: var(--space-sm);
+      line-height: 1.15;
+    }
+
+    .hero-tagline {
+      font-size: clamp(1rem, 2vw, 1.25rem);
+      font-weight: 300;
+      margin-bottom: var(--space-lg);
+      opacity: 0.9;
+      line-height: 1.6;
+    }
+
+    /* ABOUT */
+    .about {
+      background-color: var(--color-white);
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: var(--space-xl);
+      align-items: center;
+    }
+
+    .about-image {
+      aspect-ratio: 4 / 5;
+      background: linear-gradient(135deg, var(--color-primary-10) 0%, var(--color-border) 50%, var(--color-primary-10) 100%);
+      border-radius: var(--border-radius-lg);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .about-image::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: repeating-linear-gradient(
+        45deg,
+        transparent,
+        transparent 20px,
+        var(--color-primary-10) 20px,
+        var(--color-primary-10) 21px
+      );
+      opacity: 0.5;
+    }
+
+    .about-text h2 {
+      font-family: var(--font-heading);
+      font-weight: 400;
+      font-size: clamp(2rem, 3vw, 2.75rem);
+      color: var(--color-dark);
+      letter-spacing: -0.5px;
+      margin-bottom: var(--space-md);
+    }
+
+    .about-text p {
+      margin-bottom: var(--space-sm);
+      color: var(--color-text);
+    }
+
+    /* PHILOSOPHY / APPROACH */
+    .approach {
+      background-color: var(--color-bg);
+    }
+
+    .approach .section-heading,
+    .approach .eyebrow {
+      text-align: center;
+    }
+
+    .bento-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: var(--space-md);
+    }
+
+    .bento-item {
+      background: var(--color-white);
+      padding: var(--space-lg);
+      border-radius: var(--border-radius-lg);
+      border: 1px solid var(--color-border);
+      transition: box-shadow var(--transition-fast), transform var(--transition-fast);
+    }
+
+    .bento-item:hover {
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+      transform: translateY(-2px);
+    }
+
+    .bento-item h3 {
+      font-family: var(--font-heading);
+      font-weight: 500;
+      font-size: 1.5rem;
+      color: var(--color-dark);
+      margin-bottom: var(--space-xs);
+      letter-spacing: -0.3px;
+    }
+
+    .bento-item p {
+      font-size: 15px;
+      line-height: 1.7;
+    }
+
+    .bento-large {
+      grid-column: span 2;
+    }
+
+    .bento-wide {
+      grid-column: span 3;
+    }
+
+    /* PROGRAMMES */
+    .programmes {
+      background-color: var(--color-white);
+    }
+
+    .programmes .section-heading,
+    .programmes .eyebrow {
+      text-align: center;
+    }
+
+    .programme-cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: var(--space-md);
+    }
+
+    .programme-card {
+      background: var(--color-bg);
+      padding: var(--space-lg);
+      border-radius: var(--border-radius-lg);
+      border: 1px solid var(--color-border);
+      text-align: center;
+      transition: box-shadow var(--transition-fast), transform var(--transition-fast);
+    }
+
+    .programme-card:hover {
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+      transform: translateY(-2px);
+    }
+
+    .programme-icon {
+      font-size: 2.5rem;
+      display: block;
+      margin-bottom: var(--space-sm);
+    }
+
+    .programme-card h3 {
+      font-family: var(--font-heading);
+      font-weight: 500;
+      font-size: 1.75rem;
+      color: var(--color-dark);
+      margin-bottom: var(--space-xs);
+      letter-spacing: -0.3px;
+    }
+
+    .age-range {
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--color-primary);
+      letter-spacing: 0.5px;
+      margin-bottom: var(--space-sm);
+    }
+
+    .programme-card > p:last-child {
+      font-size: 15px;
+      line-height: 1.7;
+    }
+
+    /* TESTIMONIALS */
+    .testimonials {
+      background-color: var(--color-bg);
+      text-align: center;
+    }
+
+    .testimonial {
+      max-width: 700px;
+      margin: 0 auto;
+      border: none;
+      padding: 0;
+    }
+
+    .testimonial p {
+      font-family: var(--font-heading);
+      font-size: clamp(1.25rem, 2.5vw, 1.75rem);
+      font-style: italic;
+      font-weight: 400;
+      color: var(--color-dark);
+      line-height: 1.6;
+      margin-bottom: var(--space-md);
+    }
+
+    .testimonial cite {
+      font-family: var(--font-body);
+      font-style: normal;
+      font-size: 15px;
+      color: var(--color-primary);
+      letter-spacing: 0.5px;
+    }
+
+    /* CONTACT */
+    .contact {
+      background-color: var(--color-white);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: var(--space-xl);
+      align-items: start;
+    }
+
+    .contact-info h2 {
+      font-family: var(--font-heading);
+      font-weight: 400;
+      font-size: clamp(2rem, 3vw, 2.75rem);
+      color: var(--color-dark);
+      letter-spacing: -0.5px;
+      margin-bottom: var(--space-md);
+    }
+
+    .contact-info p {
+      margin-bottom: var(--space-sm);
+    }
+
+    .contact-form {
+      background: var(--color-bg);
+      padding: var(--space-lg);
+      border-radius: var(--border-radius-lg);
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+    }
+
+    .form-group {
+      margin-bottom: 20px;
+    }
+
+    .contact-form label {
+      display: block;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--color-primary);
+      letter-spacing: 0.3px;
+      margin-bottom: 6px;
+    }
+
+    .required {
+      color: var(--color-primary);
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+      font-family: var(--font-body);
+      font-size: 15px;
+      color: var(--color-text);
+      background-color: var(--color-white);
+      border: 1px solid var(--color-border);
+      border-radius: var(--border-radius);
+      padding: 14px 16px;
+      width: 100%;
+      transition: border-color var(--transition-fast);
+      -webkit-appearance: none;
+      -moz-appearance: none;
+      appearance: none;
+    }
+
+    .contact-form input:focus,
+    .contact-form textarea:focus {
+      outline: none;
+      border-color: var(--color-primary);
+      box-shadow: 0 0 0 2px var(--color-primary-15);
+    }
+
+    .contact-form input::placeholder,
+    .contact-form textarea::placeholder {
+      color: var(--color-placeholder);
+      font-style: normal;
+    }
+
+    .contact-form textarea {
+      min-height: 100px;
+      resize: vertical;
+      line-height: 1.8;
+    }
+
+    /* FOOTER */
+    .site-footer {
+      background: var(--color-dark);
+      color: rgba(255, 255, 255, 0.8);
+      padding: var(--space-xl) 0 var(--space-md);
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: var(--space-lg);
+    }
+
+    .site-footer h4 {
+      font-family: var(--font-heading);
+      color: var(--color-white);
+      font-weight: 400;
+      font-size: 1.25rem;
+      margin-bottom: var(--space-sm);
+      letter-spacing: -0.3px;
+    }
+
+    .site-footer p {
+      font-size: 15px;
+      line-height: 1.8;
+    }
+
+    .site-footer a {
+      color: rgba(255, 255, 255, 0.7);
+    }
+
+    .site-footer a:hover {
+      color: var(--color-white);
+    }
+
+    .footer-links li {
+      margin-bottom: var(--space-xs);
+    }
+
+    .footer-bottom {
+      margin-top: var(--space-lg);
+      padding-top: var(--space-md);
+      border-top: 1px solid rgba(255, 255, 255, 0.15);
+      text-align: center;
+      font-size: 14px;
+      color: rgba(255, 255, 255, 0.5);
+    }
+
+    /* SCROLL REVEAL */
+    .reveal {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity var(--transition-slow), transform var(--transition-slow);
+    }
+
+    .reveal.revealed {
+      opacity: 1;
+      transform: translateY(0) translateX(0);
+    }
+
+    .reveal-left {
+      transform: translateX(-30px);
+    }
+
+    .reveal-right {
+      transform: translateX(30px);
+    }
+
+    .reveal-stagger:nth-child(1) { transition-delay: 0s; }
+    .reveal-stagger:nth-child(2) { transition-delay: 0.1s; }
+    .reveal-stagger:nth-child(3) { transition-delay: 0.15s; }
+    .reveal-stagger:nth-child(4) { transition-delay: 0.2s; }
+    .reveal-stagger:nth-child(5) { transition-delay: 0.25s; }
+
+    /* TABLET */
+    @media (max-width: 1024px) {
+      .bento-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .bento-large {
+        grid-column: span 2;
+      }
+
+      .bento-wide {
+        grid-column: span 2;
+      }
+
+      .programme-cards {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .programme-card:last-child {
+        grid-column: span 2;
+        max-width: 400px;
+        justify-self: center;
+        width: 100%;
+      }
+    }
+
+    /* MOBILE */
+    @media (max-width: 768px) {
+      :root {
+        --space-2xl: 64px;
+      }
+
+      .hero {
+        min-height: 100svh;
+      }
+
+      .hamburger {
+        display: flex;
+      }
+
+      .nav-overlay {
+        display: block;
+      }
+
+      #navLinks {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 75vw;
+        max-width: 320px;
+        height: 100vh;
+        background: var(--color-white);
+        padding: var(--space-2xl) var(--space-lg);
+        transition: right 0.35s ease;
+        z-index: 999;
+        overflow-y: auto;
+      }
+
+      #navLinks.open {
+        right: 0;
+      }
+
+      #navLinks ul {
+        flex-direction: column;
+        gap: 0;
+        align-items: stretch;
+      }
+
+      #navLinks a {
+        display: block;
+        padding: 16px 0;
+        font-size: 18px;
+        min-height: 44px;
+        color: var(--color-text);
+        border-bottom: 1px solid var(--color-border);
+      }
+
+      #navLinks a:hover {
+        color: var(--color-dark);
+      }
+
+      #navLinks .nav-cta {
+        margin-top: var(--space-sm);
+        text-align: center;
+        border-bottom: none;
+        padding: 14px 24px;
+      }
+
+      .about-grid {
+        grid-template-columns: 1fr;
+        gap: var(--space-lg);
+      }
+
+      .about-image {
+        aspect-ratio: 16 / 10;
+      }
+
+      .bento-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .bento-large,
+      .bento-wide {
+        grid-column: span 1;
+      }
+
+      .programme-cards {
+        grid-template-columns: 1fr;
+      }
+
+      .programme-card:last-child {
+        grid-column: span 1;
+        max-width: none;
+      }
+
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+    }
+
+    /* SMALL MOBILE */
+    @media (max-width: 480px) {
+      :root {
+        --container-padding: 16px;
+        --space-lg: 32px;
+        --space-2xl: 48px;
+      }
+
+      .bento-item,
+      .programme-card {
+        padding: var(--space-md);
+      }
+
+      .contact-form {
+        padding: var(--space-md);
+      }
+    }
+  </style>
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
 
-<header class="nav">
-  <div class="nav-inner">
-    <a href="#" class="mark">Ascot <em>Early Childhood</em></a>
-    <nav class="nav-right">
-      <a class="micro" href="#ethos">Ethos</a>
-      <a class="micro" href="#programmes">Programmes</a>
-      <a class="micro" href="#day">A day here</a>
-      <a class="nav-cta" href="#visit">Book a visit →</a>
-    </nav>
-  </div>
-</header>
-
-<main>
-
-  <!-- HERO -->
-  <section class="hero">
-    <div class="hero-grid">
-      <div>
-        <h1>A small, <em>slow</em> early learning home in Ascot.</h1>
-        <div class="hero-meta">
-          <p><span class="micro col-label">What it is</span>A boutique nature-led centre for twelve small humans at a time, tucked between Queenslanders on Sutherland Ave.</p>
-          <p><span class="micro col-label">Hours &amp; place</span>Mon–Fri · 7:30 – 5:30<br>Ascot, Brisbane QLD 4007<br>(07) 1234 5678</p>
-        </div>
-      </div>
-      <div class="plate" aria-hidden="true">
-        <span class="plate-badge">est.<br>2018</span>
-        <span class="plate-cap">a home, not a centre</span>
-      </div>
-    </div>
-  </section>
-
-  <!-- MARQUEE -->
-  <div class="marquee" aria-hidden="true">
-    <div class="marquee-track">
-      <span>muddy hands</span><span class="dot">✺</span>
-      <span>long mornings</span><span class="dot">✺</span>
-      <span>slow lunches</span><span class="dot">✺</span>
-      <span>afternoon light</span><span class="dot">✺</span>
-      <span>small wonders</span><span class="dot">✺</span>
-      <span>quiet rest</span><span class="dot">✺</span>
-      <span>muddy hands</span><span class="dot">✺</span>
-      <span>long mornings</span><span class="dot">✺</span>
-      <span>slow lunches</span><span class="dot">✺</span>
-      <span>afternoon light</span><span class="dot">✺</span>
-      <span>small wonders</span><span class="dot">✺</span>
-      <span>quiet rest</span><span class="dot">✺</span>
-    </div>
-  </div>
-
-  <!-- ETHOS -->
-  <section class="ethos" id="ethos">
-    <div class="ethos-inner">
-      <div class="ethos-lead">
-        <span class="micro">The way we work</span>
-        <h2>Four small promises we try to keep.</h2>
-      </div>
-      <div class="ethos-list">
-        <div class="ethos-item">
-          <span class="ethos-num">01</span>
-          <div class="ethos-body">
-            <h3>We don't rush mornings.</h3>
-            <p>Children arrive, settle, and follow the day where it goes. No bells, no sharp transitions — just enough routine to feel held.</p>
-          </div>
-        </div>
-        <div class="ethos-item">
-          <span class="ethos-num">02</span>
-          <div class="ethos-body">
-            <h3>Nature is the third teacher.</h3>
-            <p>Dirt, rain, sticks, and afternoon shade do half the work. Our garden is as loved as our studio.</p>
-          </div>
-        </div>
-        <div class="ethos-item">
-          <span class="ethos-num">03</span>
-          <div class="ethos-body">
-            <h3>Twelve children, known by name.</h3>
-            <p>We keep groups small and ratios low so every child is truly seen — and so our educators can actually be present.</p>
-          </div>
-        </div>
-        <div class="ethos-item">
-          <span class="ethos-num">04</span>
-          <div class="ethos-body">
-            <h3>Families are part of the village.</h3>
-            <p>You're welcome to linger at drop-off, join a working bee, or just drink the good coffee in the kitchen.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- PROGRAMMES -->
-  <section class="programmes" id="programmes">
-    <div class="programmes-head">
-      <h2>Three rooms, <em>one</em> pace.</h2>
-      <aside>We run three small rooms across the one house. Children move between them as they're ready — never when the calendar says so.</aside>
-    </div>
-    <div class="prog-list">
-      <a class="prog-row" href="#visit">
-        <span class="prog-age">6 wks — 15 mo</span>
-        <span class="prog-name">Nursery</span>
-        <span class="prog-line">Warm laps, floor time, and the kind of quiet that lets very little people feel safe.</span>
-        <span class="prog-arrow">→</span>
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="/" class="logo" aria-label="Ascot Early Childhood - Home">
+        <span class="logo-text">Ascot Early Childhood</span>
       </a>
-      <a class="prog-row" href="#visit">
-        <span class="prog-age">15 mo — 3 yrs</span>
-        <span class="prog-name">Toddlers</span>
-        <span class="prog-line">Climbing, pouring, naming the world. First words, first friends, first real opinions.</span>
-        <span class="prog-arrow">→</span>
-      </a>
-      <a class="prog-row" href="#visit">
-        <span class="prog-age">3 — 5 yrs</span>
-        <span class="prog-name">Pre-Kindy</span>
-        <span class="prog-line">Long projects, messy paint, and readiness that isn't measured in worksheets.</span>
-        <span class="prog-arrow">→</span>
-      </a>
-    </div>
-  </section>
-
-  <!-- A DAY HERE -->
-  <section class="day" id="day">
-    <div class="day-inner">
-      <div class="day-plate" aria-hidden="true"></div>
-      <div class="day-content">
-        <span class="micro">A day here</span>
-        <h2 style="margin-top:16px">An ordinary <em>Tuesday</em>, roughly.</h2>
-        <ul class="day-list">
-          <li><span class="day-time">7:30</span><span class="day-text">the gate opens <em>slow hellos</em></span></li>
-          <li><span class="day-time">9:00</span><span class="day-text">free play in the garden <em>dirt, wheels, water</em></span></li>
-          <li><span class="day-time">10:00</span><span class="day-text">morning tea outside <em>fruit from the tree</em></span></li>
-          <li><span class="day-time">11:00</span><span class="day-text">studio — paint, clay, stories</span></li>
-          <li><span class="day-time">12:30</span><span class="day-text">a proper lunch, together</span></li>
-          <li><span class="day-time">1:30</span><span class="day-text">rest, books, quiet</span></li>
-          <li><span class="day-time">3:00</span><span class="day-text">the long, golden afternoon</span></li>
-          <li><span class="day-time">5:30</span><span class="day-text">the gate closes</span></li>
+      <button class="hamburger" id="hamburger" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Open navigation menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+      <div class="nav-overlay" id="navOverlay"></div>
+      <nav id="navLinks" aria-label="Main navigation">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#approach">Our Approach</a></li>
+          <li><a href="#programmes">Programmes</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="#contact" class="nav-cta">Book a Tour</a></li>
         </ul>
-        <div class="day-sig">— with love, the Ascot team</div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <section class="hero" id="hero">
+      <video class="hero-video" autoplay muted loop playsinline aria-hidden="true">
+        <source src="AEC exterior .mp4" type="video/mp4">
+      </video>
+      <div class="hero-overlay"></div>
+      <div class="hero-content container">
+        <p class="eyebrow">Boutique Childcare in Ascot, Brisbane</p>
+        <h1>Where Little Minds Flourish</h1>
+        <p class="hero-tagline">A nurturing, nature-inspired environment where every child is known, valued, and empowered to grow.</p>
+        <a href="#contact" class="btn btn-primary">Book a Tour</a>
+      </div>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="container about-grid">
+        <div class="about-image reveal reveal-left" role="img" aria-label="Children exploring nature at Ascot Early Childhood"></div>
+        <div class="about-text reveal reveal-right">
+          <p class="eyebrow">About Us</p>
+          <h2>A Place to Belong</h2>
+          <p>Ascot Early Childhood is a boutique childcare centre nestled in the heart of Ascot, Brisbane. We provide a warm, home-like environment where children feel safe, supported, and inspired to explore the world around them.</p>
+          <p>Founded on the belief that every child deserves an exceptional start, our centre combines small group sizes with thoughtful, play-based programming to nurture each child's unique potential from their very first days.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="approach section" id="approach">
+      <div class="container">
+        <p class="eyebrow reveal">Our Approach</p>
+        <h2 class="section-heading reveal">Thoughtfully Designed Learning</h2>
+        <div class="bento-grid">
+          <div class="bento-item bento-large reveal reveal-stagger">
+            <h3>Nature-Inspired Learning</h3>
+            <p>Our outdoor spaces and natural materials invite children to connect with the environment, fostering curiosity, resilience, and a deep respect for the world around them.</p>
+          </div>
+          <div class="bento-item reveal reveal-stagger">
+            <h3>Play-Based Curriculum</h3>
+            <p>Through purposeful play, children develop critical thinking, creativity, and social skills in an environment that values joy and wonder.</p>
+          </div>
+          <div class="bento-item reveal reveal-stagger">
+            <h3>Small Group Ratios</h3>
+            <p>With intentionally small group sizes, our educators build genuine relationships with every child, ensuring each one is truly known and understood.</p>
+          </div>
+          <div class="bento-item reveal reveal-stagger">
+            <h3>Holistic Development</h3>
+            <p>We nurture the whole child — social, emotional, cognitive, and physical — through a balanced approach that honours each child's individual rhythm.</p>
+          </div>
+          <div class="bento-item bento-wide reveal reveal-stagger">
+            <h3>Community Connection</h3>
+            <p>We believe in the power of community. Our families are partners in their children's learning journey, and we foster meaningful connections that extend beyond our centre walls.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="programmes section" id="programmes">
+      <div class="container">
+        <p class="eyebrow reveal">Our Programmes</p>
+        <h2 class="section-heading reveal">Growing Together</h2>
+        <div class="programme-cards">
+          <div class="programme-card reveal reveal-stagger">
+            <span class="programme-icon" aria-hidden="true">🌱</span>
+            <h3>Nursery</h3>
+            <p class="age-range">6 weeks – 15 months</p>
+            <p>A gentle, nurturing space where our youngest learners are cradled in warmth and security, building the foundations of trust and attachment.</p>
+          </div>
+          <div class="programme-card reveal reveal-stagger">
+            <span class="programme-icon" aria-hidden="true">🦋</span>
+            <h3>Toddler Studio</h3>
+            <p class="age-range">15 months – 3 years</p>
+            <p>An environment rich in sensory exploration and emerging independence, where toddlers are empowered to discover, create, and express themselves.</p>
+          </div>
+          <div class="programme-card reveal reveal-stagger">
+            <span class="programme-icon" aria-hidden="true">🌿</span>
+            <h3>Kindergarten</h3>
+            <p class="age-range">3 – 5 years</p>
+            <p>A dynamic programme that cultivates school readiness through inquiry-based learning, collaboration, and the confidence to embrace new challenges.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="testimonials section" id="testimonials">
+      <div class="container">
+        <p class="eyebrow reveal">What Parents Say</p>
+        <blockquote class="testimonial reveal">
+          <p>"From the moment we walked through the door, we knew this was the place for our family. The educators genuinely know and love our daughter, and she comes home every day bursting with stories of adventure and discovery."</p>
+          <footer>
+            <cite>— Sarah M., Parent</cite>
+          </footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info reveal reveal-left">
+          <p class="eyebrow">Get in Touch</p>
+          <h2>We'd Love to Hear from You</h2>
+          <p>Whether you're looking for a place for your little one or simply want to learn more about our approach, we'd love to chat. Book a tour or send us a message and we'll be in touch.</p>
+          <p>Located in the heart of Ascot, Brisbane — just moments from Ascot Station and Racecourse Road.</p>
+        </div>
+        <form class="contact-form reveal reveal-right" id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="contactName">Your Name <span class="required" aria-label="required">*</span></label>
+            <input type="text" id="contactName" name="name" required aria-required="true" autocomplete="name" placeholder="Full name">
+          </div>
+          <div class="form-group">
+            <label for="contactEmail">Email <span class="required" aria-label="required">*</span></label>
+            <input type="email" id="contactEmail" name="email" required aria-required="true" autocomplete="email" placeholder="you@email.com">
+          </div>
+          <div class="form-group">
+            <label for="contactPhone">Phone</label>
+            <input type="tel" id="contactPhone" name="phone" autocomplete="tel" placeholder="04XX XXX XXX">
+          </div>
+          <div class="form-group">
+            <label for="childName">Child's Name</label>
+            <input type="text" id="childName" name="child_name" autocomplete="off" placeholder="Child's first name">
+          </div>
+          <div class="form-group">
+            <label for="childAge">Child's Age / Date of Birth</label>
+            <input type="text" id="childAge" name="child_age" autocomplete="off" placeholder="e.g. 2 years or 15/03/2024">
+          </div>
+          <div class="form-group">
+            <label for="contactMessage">Message</label>
+            <textarea id="contactMessage" name="message" rows="4" placeholder="Tell us about your family..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Send Enquiry</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <h4>Ascot Early Childhood</h4>
+        <p>[Street Address]<br>Ascot QLD 4007</p>
+        <p>Phone: (07) XXXX XXXX<br>Email: hello@ascotearlychildhood.com.au</p>
+      </div>
+      <div class="footer-col">
+        <h4>Hours</h4>
+        <p>Monday – Friday<br>7:00 am – 6:00 pm</p>
+        <p>Closed on public holidays</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#approach">Our Approach</a></li>
+          <li><a href="#programmes">Programmes</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
       </div>
     </div>
-  </section>
-
-  <!-- VISIT -->
-  <section class="visit" id="visit">
-    <div class="visit-inner">
-      <span class="micro" style="color:rgba(245,241,234,.6)">Come visit</span>
-      <h2 style="margin-top:20px">Best seen with <em>your own eyes</em>.</h2>
-      <div class="visit-grid">
-        <div class="visit-col">
-          <span class="micro">Find us</span>
-          <p>42 Sutherland Ave<br>Ascot QLD 4007</p>
-        </div>
-        <div class="visit-col">
-          <span class="micro">Say hello</span>
-          <p>hello@ascotec.com.au<br>(07) 1234 5678</p>
-        </div>
-        <div class="visit-col">
-          <span class="micro">When</span>
-          <p>Tours on Thursdays<br>Waitlist open for 2026</p>
-        </div>
-      </div>
-      <a class="visit-cta" href="mailto:hello@ascotec.com.au">Book a tour →</a>
+    <div class="container footer-bottom">
+      <p>&copy; 2025 Ascot Early Childhood. All rights reserved.</p>
     </div>
-  </section>
+  </footer>
 
-</main>
+  <script>
+    (function() {
+      'use strict';
 
-<footer>
-  <span>Ascot Early Childhood · Ascot QLD</span>
-  <span class="micro">© 2026 · Service Approval QLD</span>
-</footer>
+      var header = document.getElementById('siteHeader');
+      window.addEventListener('scroll', function() {
+        if (window.scrollY > 50) {
+          header.classList.add('header-scrolled');
+        } else {
+          header.classList.remove('header-scrolled');
+        }
+      }, { passive: true });
 
+      var hamburger = document.getElementById('hamburger');
+      var navLinks = document.getElementById('navLinks');
+      var navOverlay = document.getElementById('navOverlay');
+
+      function openMenu() {
+        hamburger.classList.add('active');
+        navLinks.classList.add('open');
+        navOverlay.classList.add('active');
+        hamburger.setAttribute('aria-expanded', 'true');
+        hamburger.setAttribute('aria-label', 'Close navigation menu');
+        document.body.style.overflow = 'hidden';
+      }
+
+      function closeMenu() {
+        hamburger.classList.remove('active');
+        navLinks.classList.remove('open');
+        navOverlay.classList.remove('active');
+        hamburger.setAttribute('aria-expanded', 'false');
+        hamburger.setAttribute('aria-label', 'Open navigation menu');
+        document.body.style.overflow = '';
+      }
+
+      hamburger.addEventListener('click', function() {
+        if (hamburger.classList.contains('active')) {
+          closeMenu();
+        } else {
+          openMenu();
+        }
+      });
+
+      navOverlay.addEventListener('click', closeMenu);
+
+      navLinks.querySelectorAll('a').forEach(function(link) {
+        link.addEventListener('click', closeMenu);
+      });
+
+      document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape' && hamburger.classList.contains('active')) {
+          closeMenu();
+          hamburger.focus();
+        }
+      });
+
+      document.querySelectorAll('a[href^="#"]').forEach(function(anchor) {
+        anchor.addEventListener('click', function(e) {
+          var targetId = this.getAttribute('href');
+          if (targetId === '#') return;
+          var target = document.querySelector(targetId);
+          if (target) {
+            e.preventDefault();
+            var headerOffset = 80;
+            var elementPosition = target.getBoundingClientRect().top;
+            var offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+            window.scrollTo({
+              top: offsetPosition,
+              behavior: 'smooth'
+            });
+          }
+        });
+      });
+
+      if ('IntersectionObserver' in window) {
+        var revealObserver = new IntersectionObserver(function(entries) {
+          entries.forEach(function(entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('revealed');
+              revealObserver.unobserve(entry.target);
+            }
+          });
+        }, {
+          threshold: 0.15,
+          rootMargin: '0px 0px -50px 0px'
+        });
+
+        document.querySelectorAll('.reveal').forEach(function(el) {
+          revealObserver.observe(el);
+        });
+      } else {
+        document.querySelectorAll('.reveal').forEach(function(el) {
+          el.classList.add('revealed');
+        });
+      }
+
+      document.body.classList.add('loaded');
+    })();
+  </script>
 </body>
 </html>
